@@ -4,53 +4,37 @@
     <tr>
       <th>Configuration</th>
       <th colspan="1">OS</th>
-      <th>CMAKE<span>/configuration</span> options</th>
+      <th>CMAKE/configuration options</th>
       <th>Compiler</th>
-      <th colspan="1">Environment</th>
+      <th>Environment</th>
     </tr>
     <tr>
       <td><a href=http://mediasdk.intel.com/buildbot/#/builders/19>build</a></td>
-      <td>
-        <span>CentOS 7.3</span>
-      </td>
+      <td>CentOS 7.3</td>
       <td>-DINSTALL_DRIVER_SYSCONF=OFF -DBUILD_TYPE=release</td>
-      <td>
-        <span>gcc-6.3.1</span>
-      </td>
-      <td colspan="1">x11, wayland, opencl</td>
+      <td>gcc-6.3.1</td>
+      <td>x11, wayland, opencl</td>
     </tr>
     <tr>
       <td><a href=http://mediasdk.intel.com/buildbot/#/builders/29>build-debug</a></td>
-      <td>
-        <span>CentOS 7.3</span>
-      </td>
+      <td>CentOS 7.3</td>
       <td>-DINSTALL_DRIVER_SYSCONF=OFF -DBUILD_TYPE=debug</td>
-      <td>
-        <span>gcc-6.3.1</span>
-      </td>
-      <td colspan="1">x11, wayland, opencl</td>
+      <td>gcc-6.3.1</td>
+      <td>x11, wayland, opencl</td>
     </tr>
     <tr>
       <td><a href=http://mediasdk.intel.com/buildbot/#/builders/32>build-release-internal</a></td>
-      <td>
-        <span>CentOS 7.3</span>
-      </td>
+      <td>CentOS 7.3</td>
       <td>-DINSTALL_DRIVER_SYSCONF=OFF -DBUILD_TYPE=release-internal</td>
-      <td>
-        <span>gcc-6.3.1</span>
-      </td>
-      <td colspan="1">x11, wayland, opencl</td>
+      <td>gcc-6.3.1</td>
+      <td>x11, wayland, opencl</td>
     </tr>
     <tr>
       <td><a href=http://mediasdk.intel.com/buildbot/#/builders/37>build-gcc-9.2.0</a></td>
-      <td>
-        <span>CentOS 7.3</span>
-      </td>
+      <td>CentOS 7.3</td>
       <td>-DINSTALL_DRIVER_SYSCONF=OFF -DBUILD_TYPE=release</td>
-      <td>
-        <span>gcc-9.2.0</span>
-      </td>
-      <td colspan="1">x11, wayland, opencl</td>
+      <td>gcc-9.2.0/td>
+      <td>x11, wayland, opencl</td>
     </tr>
   </tbody>
 </table>
