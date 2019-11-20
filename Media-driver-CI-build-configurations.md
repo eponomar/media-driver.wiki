@@ -1,4 +1,3 @@
-<h2 class="auto-cursor-target">Current configurations</h2>
 <table>
   <tbody>
     <tr>
